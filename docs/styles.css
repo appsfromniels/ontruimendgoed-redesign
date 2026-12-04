@@ -1232,6 +1232,31 @@ section {
     margin: 0 auto var(--space-xl);
 }
 
+.service-hero-image {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.service-hero-image .container {
+    position: relative;
+    z-index: 2;
+}
+
+.service-hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(26, 58, 52, 0.6) 0%, rgba(13, 31, 28, 0.7) 100%);
+    z-index: 1;
+}
+
 .service-intro {
     padding: var(--space-4xl) 0;
 }

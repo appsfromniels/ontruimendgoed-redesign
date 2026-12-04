@@ -10,7 +10,10 @@
       "Bash(git commit:*)",
       "Bash(git branch:*)",
       "Bash(git remote add:*)",
-      "Bash(git push:*)"
+      "Bash(git push:*)",
+      "Bash(start \"\" \"C:\\\\Users\\\\niels\\\\Documents\\\\klanten\\\\ontruimend goed\\\\website redesign\\\\docs\\\\werkwijze.html\")",
+      "Bash(copy:*)",
+      "Bash(start \"\" \"C:/Users/niels/Documents/klanten/ontruimend goed/website redesign/docs/woningontruiming.html\")"
     ]
   }
 }
